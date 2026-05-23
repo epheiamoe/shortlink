@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" fill="none">
+  <circle cx="40" cy="40" r="36" fill="var(--accent-pink, #f06292)" />
+  <path d="M28 40 L40 28 L52 40 L40 52 Z" fill="white" />
+  <text x="40" y="58" text-anchor="middle" fill="white" font-size="24" font-weight="700" font-family="sans-serif">/</text>
+</svg>
